@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> Java script Arrays & Methods</h1>
+    <script>
+        document.write("<h2> Creating Arrays</h2>");
+        let fruits = ["Apple","Banana","Mango"];
+        document.write(typeof fruits);
+        document.write("fruits:" + fruits + "<br></br>")
+
+        let values=[10,20,30,40,50];
+        console.table(values);
+
+        let mixed = ["fedf","205","c521a",{name:"mad"}];
+        document.write("mixed values:" + mixed + "<br></br>")
+
+        document.write("<h2>push()-Add element at end</h2>");
+    fruits.push("orange");
+    document.write(fruits + "<br><br>");
+
+            document.write("<h2>pop() - Remove last elements</h2>");
+    fruits.pop();
+    document.write(fruits + "<br><br>");
+    let myList=fruits.toString();
+    document.write(myList + "<br><br>");
+
+    document.write("<h2>shift() - Remove first element</h2>");
+    fruits.shift();
+    document.write(fruits + "<br></br>");
+
+    document.write("<h2>unshift() - add element at start</h2>");
+    fruits.unshift("Apple");
+    document.write(fruits + "<br></br>");
+    document.write("<h2>concat() - Merge arrays</h2>");
+    let morefruits = ["Grapes","Pineapple"];
+    let allfruits=fruits.concat(morefruits);
+    document.write(fruits + "<br></br>");
+
+    </script>
+    
+</body>
+</html>
